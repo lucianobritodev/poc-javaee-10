@@ -10,9 +10,9 @@
         Java 17/21 e JakartaEE 9/10 -> JBoss EAP 8.1.x
     -->
     <groupId>com.lucianobrito</groupId>
-    <artifactId>poc-javaee</artifactId>
+    <artifactId>poc-jakartaee-11</artifactId>
     <version>${revision}</version>
-    <name>poc-javaee</name>
+    <name>poc-jakartaee-11</name>
     <packaging>pom</packaging>
 
     <properties>
